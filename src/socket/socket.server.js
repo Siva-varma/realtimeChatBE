@@ -53,6 +53,7 @@ function initSocket(httpServer) {
         fromId: userId,
         fromName: socket.user.name,
         message,
+        timestamp: new Date(),
       };
 
       if (receiverId) {
