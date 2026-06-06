@@ -1,6 +1,6 @@
 import { Router } from "express";
 import {
-  registerController,
+  registerController, loginController
 } from "../controllers/auth.controller.js";
 
 let authRouter = Router();
@@ -11,6 +11,14 @@ let authRouter = Router();
  * @access Public
  */
 authRouter.post("/register", registerController);
+
+
+/**
+ * @description Login a user
+ * @route POST /api/auth/login
+ * @access Public
+ */
+authRouter.post("/login", loginController);
 
 
 export default authRouter;
