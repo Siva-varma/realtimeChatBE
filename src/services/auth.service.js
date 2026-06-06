@@ -22,7 +22,6 @@ export const registerService = async (userData) => {
     name: userData.name,
     email: userData.email,
     password: userData.password,
-    role: userData.role,
   });
 
   // create JWT token for the user
